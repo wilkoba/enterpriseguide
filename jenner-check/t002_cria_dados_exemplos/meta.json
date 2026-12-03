@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cria_dados_exemplos",
+  "source_file": "cria_dados_exemplos.sas",
+  "source_blob_sha": "38732a210ef9b74300d70c1dce1cce6e32bd3339",
+  "source_commit": "ebac45a3722ece6d04cc60fd3f04becd68b5f64b",
+  "notes": "Builds the staff and payroll sample tables from inline datalines; only edit: libname DADOS path redirected from a local OneDrive folder to '.'."
+}

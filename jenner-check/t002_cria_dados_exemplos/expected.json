@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-03T04:20:26.466308Z",
+  "_captured_run_id": "r_54ea3ecd4d2240e8957c22924b07063e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set DADOS.STAFF has 100 observations and 6 variables.",
+    "NOTE: The data set DADOS.PAYROLL has 100 observations and 6 variables.",
+    "NOTE: Processing inline DATALINES (148 lines)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
